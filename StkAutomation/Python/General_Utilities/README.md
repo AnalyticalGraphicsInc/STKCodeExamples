@@ -174,6 +174,18 @@ This automates the use of the Sensor Obscuration Tool to determine when the sun'
 
 ---
 
+## [Obscuration2CalcScalar.py](Obscuration2CalcScalar.py)
+
+This automates the use of the Sensor Obscuration Tool to determine when a specified object in the FOV of a sensor. The script takes inputs of a sensor path, obscuring and non-obscuring object paths, start and stop analysis times, step size in seconds, the metric to specify the percent obscuration that determines if a sensor is obscured, and save location for a calc scalar file. The script writes a calculation scalar file that represents the percent obscuration of the sensor's FOV by the obscuring objects. This gets imported back into STK and is used as a condition, where the condition is satisfied if the percent obscuration is greater than the metric input. This condition is used to create a satisfaction interval when the metric for percent obscuration is met. This script can be easily adapted for other obscuring objects as well.
+
+### Dependencies
+
+* Licenses: [STK Pro](https://www.ansys.com/content/dam/amp/2022/june/webpage-requests/stk-product-page/brochures/stk-pro-brochure.pdf)
+* Other Scripts: N/A
+* Scenario: N/A
+
+---
+
 ## [writeComplexBistaticRCS.py](writeCopmlexBistaticRCS.py)
 
 This accepts a bistatic RCS export from Ansys HFSS and converts it into *.rcs format for import into STK. Inputs are the horizontal and vertical incident data file paths, the primary polarization channel (horizontal or vertical), and the output file path.
